@@ -38,6 +38,7 @@ All config paramters explained:
 # Commands Overview and Examples
 you can test the bot yourself, just add `teampy@myteamspeak.com` to your contacts  
 <br>
+## General
 ### !gif:   
 ![image](https://user-images.githubusercontent.com/77844672/233781468-ad3a85d0-34e7-4774-ac6c-17dc28d15ab1.png)
 
@@ -66,7 +67,7 @@ Example 1, without custom emojis:
 Example 2, with custom emojis:  
 ![image](https://user-images.githubusercontent.com/77844672/233788022-f4c352ce-6321-4aaa-b651-b4311d08be97.png)
 
-
+## Admin 
 ### !admin version
 ![image](https://user-images.githubusercontent.com/77844672/233782231-6387a283-21a0-4af9-a2aa-16f28534b9fb.png)
 
