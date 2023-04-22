@@ -36,8 +36,49 @@ All config paramters explained:
 
 
 # Commands Overview and Examples
+you can test the bot yourself, just add `teampy@myteamspeak.com` to your contacts  
+<br>
+### !gif:   
+![image](https://user-images.githubusercontent.com/77844672/233781468-ad3a85d0-34e7-4774-ac6c-17dc28d15ab1.png)
 
-TBD
+### !gif \<string\>
+![image](https://user-images.githubusercontent.com/77844672/233781509-15c72e8d-e578-4ef9-9555-804cd2c23921.png)
 
+### !eth  
+![image](https://user-images.githubusercontent.com/77844672/233781522-1171fef9-1938-4a90-bee8-e48b2552b2bc.png)
 
+### !btc  
+![image](https://user-images.githubusercontent.com/77844672/233781570-6669a30c-914e-41b1-9bbb-67499f77ac9d.png)
+
+### !whoami
+![image](https://user-images.githubusercontent.com/77844672/233781997-240de786-3e98-45dc-908c-2e8c7d1f78e3.png)
+
+### !whois \<identifier\>
+![image](https://user-images.githubusercontent.com/77844672/233782002-7bf8457e-25ef-4c5b-83dd-b757e8eda007.png)
+
+### !admin version
+![image](https://user-images.githubusercontent.com/77844672/233782231-6387a283-21a0-4af9-a2aa-16f28534b9fb.png)
+
+### admin health
+![image](https://user-images.githubusercontent.com/77844672/233782333-d0afc7f9-8412-4545-81ef-55fd9bbd05b7.png)
+
+### !admin stop
+![image](https://user-images.githubusercontent.com/77844672/233782343-25a8545c-1c5a-4e5a-9406-8161ec1de2a8.png)  
+(process exited on server)
+
+### !admin restart
+![image](https://user-images.githubusercontent.com/77844672/233782474-a6db2d7a-9eba-40b0-9792-913e0cd60c55.png)  
+(process restarted on server, should react after some seconds again)
+
+### !admin leave-room
+![image](https://user-images.githubusercontent.com/77844672/233782545-3d1463a7-24d0-40af-8ea4-23b455e912ad.png)
+
+### !admin stats
+![image](https://user-images.githubusercontent.com/77844672/233782630-24f317a2-8840-4f67-932f-d228a8c7b6ef.png) 
+
+### !admin reload
+![image](https://user-images.githubusercontent.com/77844672/233782716-67d105df-27a8-4bc2-b0cc-9f657b4cddf4.png)
+
+### !admin autojoin
+![image](https://user-images.githubusercontent.com/77844672/233782767-bdce1854-a825-455a-96b3-26bc4062c27f.png)
 
