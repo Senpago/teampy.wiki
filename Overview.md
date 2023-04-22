@@ -56,6 +56,10 @@ you can test the bot yourself, just add `teampy@myteamspeak.com` to your contact
 ### !whois \<identifier\>
 ![image](https://user-images.githubusercontent.com/77844672/233782002-7bf8457e-25ef-4c5b-83dd-b757e8eda007.png)
 
+### !roll
+
+### !poll \<string\>
+
 ### !admin version
 ![image](https://user-images.githubusercontent.com/77844672/233782231-6387a283-21a0-4af9-a2aa-16f28534b9fb.png)
 
